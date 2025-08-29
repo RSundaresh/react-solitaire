@@ -27,6 +27,10 @@ module.exports = {
       {
         test: /\.(png|jpg)$/, 
         use: 'url-loader?limit=8192'
+      },
+      {
+        test: /\.css$/,
+        use: ['style-loader', 'css-loader', 'postcss-loader']
       }
     ]
   }

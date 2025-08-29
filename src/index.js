@@ -1,5 +1,6 @@
 import ReactDOM from 'react-dom';
 import React from 'react';
+import './index.css';
 import Game from './components/controller/Game.jsx';
 import Card from './components/display/Card.jsx';
 import { Suits, Ranks } from './constants';
